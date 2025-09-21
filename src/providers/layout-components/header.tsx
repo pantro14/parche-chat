@@ -52,7 +52,10 @@ function Header() {
     <div className='bg-primary w-full p-5 flex justify-between items-center border-b border-solid border-gray-300'>
       <div className='gap-5 flex items-center border-radius-md'>
         <div className='bg-white'>
-          <Avatar src='https://img.clerk.com/eyJ0eXBlIjoicHJveHkiLCJzcmMiOiJodHRwczovL2ltYWdlcy5jbGVyay5kZXYvdXBsb2FkZWQvaW1nXzMxeFBzM0NuWTg0N29QVThuTzUyRHMxT25OUiJ9?width=400'></Avatar>
+          <Avatar
+            data-testid='static-avatar'
+            src='https://img.clerk.com/eyJ0eXBlIjoicHJveHkiLCJzcmMiOiJodHRwczovL2ltYWdlcy5jbGVyay5kZXYvdXBsb2FkZWQvaW1nXzMxeFBzM0NuWTg0N29QVThuTzUyRHMxT25OUiJ9?width=400'
+          ></Avatar>
         </div>
         <h1 className='text-2xl font-semibold text-white'>Parche Chat</h1>
       </div>
@@ -67,6 +70,7 @@ function Header() {
         <div className='gap-5 flex items-center'>
           <span className='text-white'>{currentUserData?.name}</span>
           <Avatar
+            data-testid='user-avatar'
             className='cursor-pointer'
             src={currentUserData?.profilePicture}
             onClick={() => {
